@@ -1,0 +1,7 @@
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/1.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/2.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/3.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/4.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/5.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/6.JPG?raw=true)
+![](https://github.com/itikizera/Portal-MVP/blob/master/Print/7.JPG?raw=true)
